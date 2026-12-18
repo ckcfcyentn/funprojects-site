@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "effectiveDate": "2026-12-19",
+  "title": "Privacy Policy for FinPad",
+  "publisher": "funProjects.app",
+  "contact": "support@funProjects.app",
+  "website": "https://funprojects.app/finpad/privacy",
+  "intro": [
+    "Effective Date: December 19, 2026\nPublisher: funProjects.app",
+    "FinPad is designed to respect your privacy. This Privacy Policy explains how FinPad (the iOS app and its Home Screen widget) and its support pages on funprojects.app handle information."
+  ],
+  "sections": [
+    {
+      "heading": "1. Summary",
+      "blocks": [
+        {
+          "type": "bullet",
+          "label": "No personal data collected",
+          "text": "FinPad does not collect, transmit, or store any personal information on external servers."
+        },
+        {
+          "type": "bullet",
+          "label": "No accounts, ads, or tracking",
+          "text": "FinPad requires no sign-up, displays no advertisements, and includes no third-party tracking or analytics SDKs."
+        },
+        {
+          "type": "bullet",
+          "label": "Works offline",
+          "text": "All FinPad calculations work offline. The only network request FinPad may make is when you open Settings → Privacy, to check funprojects.app for an updated version of this Privacy Policy. This request downloads a static file and does not send your calculations, identifiers, or personal information."
+        }
+      ]
+    },
+    {
+      "heading": "2. Information Stored on Your Device",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The FinPad app and its Home Screen widget each save their own calculation state locally on your device, and they do not automatically sync with each other in the background. Only when you tap the widget's display to open the app does the app take on the widget's current calculation state. This one-way handoff happens on your device, and the data does not leave it. FinPad also stores your app preferences (such as appearance and tutorial status) locally on your device. It uses iOS local storage, an on-device App Group shared only between FinPad and its widget, and UserDefaults for settings."
+        },
+        {
+          "type": "paragraph",
+          "text": "This local data never leaves your device through FinPad, and funProjects.app has no access to it."
+        },
+        {
+          "type": "bullet",
+          "label": "Home Screen widget",
+          "text": "Home Screen widgets display your current calculation and recent keys on your device screen. You can hide them at any time by removing the widget."
+        },
+        {
+          "type": "bullet",
+          "label": "Copy",
+          "text": "Tapping Copy writes only the copied value to the iOS clipboard. FinPad never reads your clipboard."
+        },
+        {
+          "type": "bullet",
+          "label": "Diagnostic error logs",
+          "text": "Local diagnostic error logs record only error codes and never financial inputs or calculation values."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you have iCloud Backup or another device backup enabled in iOS, Apple may include local app data in your personal backup according to your Apple settings."
+        }
+      ]
+    },
+    {
+      "heading": "3. Support Communications",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you choose to contact us by email at support@funProjects.app, we receive your email address and the contents of your message. We use this information solely to respond to your inquiry and improve FinPad. We never sell, rent, or share your email address or messages with third parties for marketing or advertising."
+        }
+      ]
+    },
+    {
+      "heading": "4. Third-Party Services & Apple Platform",
+      "blocks": [
+        {
+          "type": "bullet",
+          "label": "No third-party SDKs",
+          "text": "FinPad does not integrate third-party analytics, crash-reporting, or advertising SDKs."
+        },
+        {
+          "type": "bullet",
+          "label": "Apple App Store & iOS",
+          "text": "Downloading FinPad, managing purchases, and optional system-level crash or usage diagnostics (if you have opted in via iOS Settings) are handled by Apple under Apple's Privacy Policy. We do not receive personally identifiable information from Apple."
+        },
+        {
+          "type": "bullet",
+          "label": "Website (funprojects.app)",
+          "text": "Our static support and privacy pages on funprojects.app do not use advertising cookies or third-party analytics. As with most websites, our hosting and DNS providers may process standard technical request logs (such as IP addresses) to deliver the pages and protect against abuse."
+        }
+      ]
+    },
+    {
+      "heading": "5. Data Retention and Deletion",
+      "blocks": [
+        {
+          "type": "bullet",
+          "label": "On-device data",
+          "text": "You have full control over all data stored by FinPad. You can clear calculator values within the app, or delete all locally stored data at any time by deleting FinPad from your device. Please note that using iOS \"Offload App\" keeps local app data until the app is fully deleted."
+        },
+        {
+          "type": "bullet",
+          "label": "Support emails",
+          "text": "We keep support emails only as long as needed to resolve your inquiry and maintain basic support records. You may request deletion of your support correspondence at any time by emailing support@funProjects.app."
+        }
+      ]
+    },
+    {
+      "heading": "6. Children's Privacy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "FinPad does not collect personal information from anyone, including children under the age of 13 (or the minimum age required in your jurisdiction)."
+        }
+      ]
+    },
+    {
+      "heading": "7. Changes to This Privacy Policy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If we update this Privacy Policy, for example if future versions of FinPad add new features, we will post the revised policy on this page and update the Effective Date above."
+        }
+      ]
+    },
+    {
+      "heading": "8. Contact Us",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you have any questions about this Privacy Policy or wish to request deletion of a support email, please contact:"
+        },
+        {
+          "type": "paragraph",
+          "text": "funProjects.app\nEmail: support@funProjects.app\nWebsite: https://funprojects.app"
+        }
+      ]
+    }
+  ]
+}

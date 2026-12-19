@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "effectiveDate": "2026-12-19",
   "title": "Privacy Policy for FinPad",
   "publisher": "funProjects.app",
@@ -40,7 +40,7 @@
         },
         {
           "type": "paragraph",
-          "text": "This local data never leaves your device through FinPad, and funProjects.app has no access to it."
+          "text": "Your calculation data stays on your device. The diagnostic log also stays on your device unless you choose to send or share it through Report Issue."
         },
         {
           "type": "bullet",
@@ -54,8 +54,8 @@
         },
         {
           "type": "bullet",
-          "label": "Diagnostic error logs",
-          "text": "Local diagnostic error logs record only error codes and never financial inputs or calculation values."
+          "label": "Local diagnostic log",
+          "text": "FinPad keeps a short diagnostic log on your device covering the last 15 minutes. It records only redacted action categories, settings summaries, and error codes. It never records the numbers you enter or the results FinPad calculates."
         },
         {
           "type": "paragraph",
